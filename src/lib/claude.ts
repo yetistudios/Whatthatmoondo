@@ -2,9 +2,9 @@ import { MoonData } from "@/types";
 import { SYSTEM_PROMPT } from "./prompt";
 
 const MOCK_READINGS: Record<string, string> = {
-  default: `Okay so the moon is literally throwing a tantrum in the sky right now and your sign is catching ALL the stray cosmic energy. Mercury is in Gatorade, Venus is wearing Crocs, and your emotional support planet just left you on read. This is not a drill — this is the universe telling you to cancel plans and become one with your couch.
+  default: `The moon is full and loud, and your sign is standing directly in the emotional splash zone. Think of it as the cosmic equivalent of 47 unread emails on a Monday — survivable, but you're going to need a strategy. Your instincts are sharp right now, even if your patience isn't.
 
-Your assignment tonight: order something unhinged on DoorDash, put your phone on airplane mode, and talk to your houseplants about your feelings. They get it. They've been photosynthesizing through worse. You're literally glowing even when the stars are being dramatic — never forget that, bestie. 🌙✨`,
+Tonight's prescription: fancy grocery store sushi, something you've already watched four times, and two hours of total brain silence. The moon will move on. You should too. 🌙`,
 };
 
 function buildUserMessage(moonData: MoonData, sign: string): string {
@@ -25,7 +25,7 @@ export async function generateReading(moonData: MoonData, sign: string): Promise
   const client = new Anthropic({ apiKey });
 
   const message = await client.messages.create({
-    model: "claude-haiku-4-5-20241022",
+    model: "claude-haiku-4-5-20251001",
     max_tokens: 400,
     system: SYSTEM_PROMPT,
     messages: [

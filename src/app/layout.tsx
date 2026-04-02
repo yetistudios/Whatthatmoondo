@@ -13,12 +13,12 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "whatthatmoondo — your cosmic vibe check",
+  title: "whatthatmoondo — your daily lunar damage report",
   description:
-    "Find out how the moon is personally victimizing you today based on your zodiac sign.",
+    "Find out what the moon is doing to you today, specifically, based on your zodiac sign.",
   openGraph: {
     title: "whatthatmoondo",
-    description: "Find out how the moon is personally victimizing you today.",
+    description: "Find out what the moon is doing to you today.",
     type: "website",
   },
 };

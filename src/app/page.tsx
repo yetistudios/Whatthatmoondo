@@ -9,12 +9,12 @@ import MoonReading from "@/components/MoonReading";
 import { ReadingResponse } from "@/types";
 
 const LOADING_MESSAGES = [
-  "consulting the cosmic void...",
-  "mercury is loading...",
-  "asking the moon nicely...",
-  "channeling chaotic energy...",
-  "reading the vibes...",
-  "the stars are buffering...",
+  "consulting the void...",
+  "the moon is thinking it over...",
+  "calculating cosmic consequences...",
+  "checking the moon's schedule...",
+  "this requires astrology...",
+  "one moment, the stars are busy...",
 ];
 
 type InputMode = "sign" | "birthday";
@@ -72,14 +72,14 @@ export default function Home() {
             className="text-3xl sm:text-4xl font-bold tracking-tight"
             style={{ fontFamily: "var(--font-playfair), serif" }}
           >
-            <span className="text-white">what that </span>
+            <span className="text-white">What That </span>
             <span className="bg-gradient-to-r from-purple-400 to-amber-300 bg-clip-text text-transparent">
-              moon
+              Moon
             </span>
-            <span className="text-white"> do</span>
+            <span className="text-white"> Do?</span>
           </h1>
           <p className="text-sm text-gray-500 mt-2">
-            your daily cosmic vibe check
+            your daily lunar damage report
           </p>
         </motion.div>
 
